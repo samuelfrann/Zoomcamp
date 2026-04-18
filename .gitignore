@@ -1,0 +1,8 @@
+Samuel_accessKeys.csv
+.venv/
+.pytest_cache/
+Zoomcamp/**/.git
+Zoomcamp/**/venv/
+Zoomcamp/**/__pycache__/
+Zoomcamp/**/.pytest_cache/
+Zoomcamp/**/node_modules/
